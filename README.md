@@ -1,11 +1,11 @@
 
                             UIDGID Web-Inventory
-                    by Firmanto Ruslan <firman.62@yahoo.com>
+                    by Firmanto Ruslan <ruslan.62@yahoo.com>
                           https://ruslan01.my.id
 
 
-Website buatan sendiri yang berjalan di NetBSD 11.1 dengan nginx, PHP, dan MySQL.
-Website ini juga bisa di jalankan di semua jenis Distro Linux
+Website buatan sendiri yang telah diuji dan berjalan di NetBSD 11.1 dengan nginx, PHP, dan MySQL.
+Website ini juga bisa di jalankan di semua jenis Distro Linux, Windows, MacOS
 
 ## Fitur
 
@@ -16,9 +16,9 @@ Website ini juga bisa di jalankan di semua jenis Distro Linux
 
 ## Kebutuhan
 
-- NetBSD, Linux, Windows, Mac
-- nginx
-- PHP
+- NetBSD, Linux, Windows, MacOS
+- nginx web-server
+- PHP server-side
 - MySQL atau MariaDB
 
 ## Cara memasang
@@ -35,18 +35,18 @@ Website ini juga bisa di jalankan di semua jenis Distro Linux
 3. Saat membuat file `koneksi.php` dan `dbcon.php`
    buat aturan penulisan seperti dibawah ini
    
-   <?php
-   $hostname  = 'localhost';
-   $username  = 'root';
-   $password  = 'your-password';
-   $dbname  = 'ruslan_cmwj';
-   $db = new mysqli($hostname, $username, $password, $dbname);
-   ?>
+   `<?php`
+   `$hostname  = 'localhost';`
+   `$username  = 'root';`
+   `$password  = 'your-password';`
+   `$dbname  = 'ruslan_cmwj';`
+   `$db = new mysqli($hostname, $username, $password, $dbname);`
+   `?>`
 
-4. Database .SQL ada di dalam folder database
-   sebelum di uplod buat tabel SQL dengan nama `ruslan_cmwj`
+4. Tabel .sql ada di dalam folder database
+   sebelum di uplod buat Database SQL dengan nama `ruslan_cmwj`
 
-5. Arahkan nginx ke folder website.
+5. Arahkan nginx ke folder website di /var/www/uidgid
 
 ## Cara menggunakan
 
