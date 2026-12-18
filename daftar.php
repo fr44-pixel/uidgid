@@ -1,3 +1,4 @@
+<?php
 /**
  * Program Inventory Pergudangan Berbahasa Indonesia
  * Copyright (C) 2026 https://github.com/fr44-pixel
@@ -14,8 +15,8 @@
  *
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <https://gnu.org>.
+*/
 
-<?php
    session_start();
    if(isset($_SESSION['user_formlog'])) {
    header('location:/index.php'); }

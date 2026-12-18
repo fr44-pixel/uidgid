@@ -1,4 +1,4 @@
-/**
+<!--
  * Program Inventory Pergudangan Berbahasa Indonesia
  * Copyright (C) 2026 https://github.com/fr44-pixel
  *
@@ -14,7 +14,7 @@
  *
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <https://gnu.org>.
- */
+ -->
 
 <!DOCTYPE html>
 <html>
@@ -88,7 +88,7 @@
       <div class="item2"><p> <br/> Repair <br/> Designe</p></div>
       <div class="item3"><p>Maintenance <br/> Databases</p></div>
       <div class="item4"><p>Upgrade <br/> Source Code</p></div>
-      <div class="item5 link123"> <a href="http://192.168.205.180:8080/uidgid/monitorix/menu_utama.php" title="Ke Halaman Utama">KEMBALI</a></div>
+      <div class="item5 link123"> <a href="/monitorix/menu_utama.php" title="Ke Halaman Utama">KEMBALI</a></div>
     </div>
 
 

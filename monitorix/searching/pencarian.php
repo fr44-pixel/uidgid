@@ -1,3 +1,8 @@
+<?php
+require_once("log.php");
+?>
+
+<?php
 /**
  * Program Inventory Pergudangan Berbahasa Indonesia
  * Copyright (C) 2026 https://github.com/fr44-pixel
@@ -16,11 +21,6 @@
  * along with this program.  If not, see <https://gnu.org>.
  */
 
-<?php
-require_once("log.php");
-?>
-
-<?php
 session_start();
 if(!(isset($_SESSION['user_formlog']) && ($_SESSION['user_formlog']) != '')) {
 	header('location:/login.php');

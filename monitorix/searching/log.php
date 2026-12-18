@@ -1,3 +1,4 @@
+<?php
 /**
  * Program Inventory Pergudangan Berbahasa Indonesia
  * Copyright (C) 2026 https://github.com/fr44-pixel
@@ -16,7 +17,6 @@
  * along with this program.  If not, see <https://gnu.org>.
  */
 
-<?php
 /* Membuat Log Activity */
 
 // Sesuaikan zona waktu Anda (contoh: Asia/Jakarta)

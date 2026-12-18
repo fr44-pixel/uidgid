@@ -1,5 +1,5 @@
 
-/**
+<!--
  * Program Inventory Pergudangan Berbahasa Indonesia
  * Copyright (C) 2026 https://github.com/fr44-pixel
  *
@@ -15,12 +15,13 @@
  *
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <https://gnu.org>.
- */
 
-/* CSS Grid Layout Module
+
+ * CSS Grid Layout Module
    The CSS Grid Layout Module offers a grid-based layout system,
    with rows and columns, making it easier to design web pages
    without having to use floats and positioning. */
+-->
 
 <!DOCTYPE html>
 <html>
