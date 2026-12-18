@@ -1,0 +1,17 @@
+ErrorDocument 400 http://127.0.0.1/uidgid/login.php
+ErrorDocument 401 http://127.0.0.1/uidgid/login.php
+ErrorDocument 403 http://127.0.0.1/uidgid/login.php
+ErrorDocument 404 /leaguenotes/administration/cms/new_patch
+ErrorDocument 405 /leaguenotes/administration/cms/new_patch
+
+Options ALL -Indexes
+
+RewriteEngine On
+
+RewriteRule ^([0-9/.]+)$ index.php?Patch_No=$1 [NC,L]
+
+RewriteRule ^([0-9/.]+)&([0-9a-zA-Z_-]+)$ index.php?Patch_No=$1&tab=$2 [NC,L]
+
+RewriteRule ^patches php/patches.php [NC,L]
+
+RewriteRule ^([0-9a-zA-Z_-]+)$ index.php?Champion=$1 [NC,L]

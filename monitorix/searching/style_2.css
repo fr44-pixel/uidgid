@@ -1,0 +1,62 @@
+/* Designe Style Header Searching */
+@font-face {
+  font-family: myfont2;
+  src: url(LuluMono.otf);
+}
+.link0 a:hover{
+	color: red;
+    text-shadow: 3px 3px 2px #ffb35d;
+}
+.link0 a:active{
+	color: red;
+    text-shadow: 3px 3px 2px #FBB2FF;
+}
+.link1{
+  float: left;
+  color: black;
+  border: 1px solid;
+  border-radius: 5px;
+  padding: 5px 15px;  font-family: myfont2;
+  font-size: 17px;
+  margin-top: 33px;
+  margin-right: -20px;
+  margin-bottom: 0px;
+  margin-left: 45px;
+  letter-spacing: 4px;
+  text-shadow: 3px 3px 7px #2E86C1;
+}
+.link2{
+  vertical-align: middle;
+  font-family: myfont2;
+  font-weight: bold;
+  font-size: 12px;
+  color: #D35400;
+  cursor: alias;
+  letter-spacing: 1px;
+}
+.inp_A0{
+  border-radius: 15px;
+  border-style: dotted;
+  border-color: #808080;
+  width: 175px;
+  letter-spacing: 1px;
+}
+.inp_A1{
+  float: left;
+  font-family: myfont2;
+  font-size: 16px;
+  text-align: center;
+  padding-top: 7px;
+  padding-right: 10px;
+  padding-bottom: 7px;
+  padding-left: 10px;
+}
+.inp_A2{
+  margin-top: 30px;
+  margin-right: -20px;
+  margin-bottom: 0px;
+  margin-left: 45px;
+}
+br{
+clear: left;
+}
