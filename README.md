@@ -34,7 +34,7 @@ Lihat file LICENSE.
    >`monitorix/searching`, dan `monitorix/sejarah`.
 
 3. Saat membuat file `koneksi.php` dan `dbcon.php`, buat aturan penulisan seperti dibawah ini
-#####PHP code
+     PHP code
        <?php
         $hostname  = 'localhost';
 		$username  = 'root';
@@ -56,21 +56,21 @@ Lihat file LICENSE.
 2. Anda bisa mendaftarkan user baru menggunakan
    >`confirm: superadmin`
 
-###Sequence Diagram
+## Sequence Diagram
                     
-```seq
-main-->Login: pilihan menu?
-Note right of main: login user\n add new user
-Login->menu utama: Logout Program\nLogin Ke Menu Utama
-menu utama-->proses: *Search\n *Editing\n *History\n*logout
-main-->add user:
-Note left of add user: username\npassword\nconfirm
-```
-###Sample Images
-Tampilan website inventory:
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-01.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-02.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-03.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-04.jpg)
+     ```seq
+     main-->Login: pilihan menu?
+     Note right of main: login user\n add new user
+     Login->menu utama: Logout Program\nLogin Ke Menu Utama
+     menu utama-->proses: *Search\n *Editing\n *History\n*logout
+     main-->add user:
+     Note left of add user: username\npassword\nconfirm
+     ```
+## Sample Images
+     Tampilan website inventory:
+     ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-01.jpg)
+     ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-02.jpg)
+     ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-03.jpg)
+     ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-04.jpg)
 ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-05.jpg)
 ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-06.jpg)
