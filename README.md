@@ -59,7 +59,7 @@ Lihat file LICENSE.
 ## Sequence Diagram
 ```mermaid
 sequenceDiagram
-main ->> login/signup: Pilihan Menu?
+main ->> login/signup: Pilihan Menu ?
 Note right of main: login user<br/>add new user
 login/signup-->>menu utama: logout Program<br/>Login Ke Menu Utama
 main--x add user:.
