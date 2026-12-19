@@ -43,18 +43,18 @@ Lihat file LICENSE.
       $db = new mysqli($hostname, $username, $password, $dbname);
     ?>
 
-4. Tabel `*.sql` ada di dalam folder database, sebelum di uplod buat Database SQL dengan nama `ruslan_uidgid`
+4. Tabel `*.sql` ada di dalam folder database, sebelum di upload buat Database SQL dengan nama `ruslan_uidgid`
 
 5. Arahkan nginx ke folder website di `/var/www/uidgid`
 
 ## Cara menggunakan
 
 1. Anda bisa login langsung dengan web-browser menggunakan
-   >`username: ruslan`
-   >`password: 123321`
+    >`username: ruslan`
+    >`password: 123321`
 
 2. Anda bisa mendaftarkan user baru menggunakan
-   >`confirm: superadmin`
+    >`confirm: superadmin`
 
 ## Sequence Diagram
 ```mermaid
@@ -74,4 +74,3 @@ Tampilan website inventory
 ![Pencarian](./sample-img/sample-04.jpg)
 ![Perubahan](./sample-img/sample-05.jpg)
 ![Sejarah](./sample-img/sample-06.jpg)
-
