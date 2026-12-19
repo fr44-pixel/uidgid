@@ -1,8 +1,6 @@
-
-     UIDGID Website Inventory
-     by Firmanto Ruslan <ruslan.62@yahoo.com>
-     https://ruslan01.my.id/
-
+                              UIDGID Website Inventory
+                    by Firmanto Ruslan <ruslan.62@yahoo.com>
+                          https://ruslan01.my.id/
 
 Website buatan sendiri yang telah diuji dan berjalan di NetBSD 11.1 dengan nginx, PHP, dan MySQL.
 Website ini juga bisa di jalankan di semua jenis Distro Linux, Windows, MacOS
