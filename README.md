@@ -34,14 +34,14 @@ Lihat file LICENSE.
    >`monitorix/searching`, dan `monitorix/sejarah`.
 
 3. Saat membuat file `koneksi.php` dan `dbcon.php`, buat aturan penulisan seperti dibawah ini
-     PHP code
-       <?php
-        $hostname  = 'localhost';
-        $username  = 'root';
-        $password  = 'your-password';
-        $dbname  = 'ruslan_uidgid';
-        $db = new mysqli($hostname, $username, $password, $dbname);
-        ?>
+#### PHP code
+    <?php
+      $hostname  = 'localhost';
+      $username  = 'root';
+      $password  = 'your-password';
+      $dbname  = 'ruslan_uidgid';
+      $db = new mysqli($hostname, $username, $password, $dbname);
+    ?>
 
 4. Tabel `*.sql` ada di dalam folder database, sebelum di uplod buat Database SQL dengan nama `ruslan_uidgid`
 
