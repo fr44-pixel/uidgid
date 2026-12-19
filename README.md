@@ -1,6 +1,6 @@
-                         UIDGID Website Inventory
-                    by Firmanto Ruslan <ruslan.62@yahoo.com>
-                          https://ruslan01.my.id/
+                      UIDGID Website Inventory
+               by Firmanto Ruslan <ruslan.62@yahoo.com>
+                       https://ruslan01.my.id/
 
 Website buatan sendiri yang telah diuji dan berjalan di NetBSD 11.1 dengan nginx, PHP, dan MySQL.
 Website ini juga bisa di jalankan di semua jenis Distro Linux, Windows, MacOS
@@ -31,8 +31,7 @@ Website ini juga bisa di jalankan di semua jenis Distro Linux, Windows, MacOS
    >`dbcon.php` di dalam folder `monitorix/editing`,
    >`monitorix/searching`, dan `monitorix/sejarah`.
 
-3. Saat membuat file `koneksi.php` dan `dbcon.php`
-   buat aturan penulisan seperti dibawah ini   
+3. Saat membuat file `koneksi.php` dan `dbcon.php` buat aturan penulisan seperti dibawah ini:   
    >`<?php`
    >`$hostname  = 'localhost';`
    >`$username  = 'root';`
