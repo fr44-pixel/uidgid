@@ -57,17 +57,17 @@ Lihat file LICENSE.
    >`confirm: superadmin`
 
 ## Sequence Diagram
+```mermaid
+sequenceDiagram
+main ->> login/signup: Pilihan Menu?
+Note right of main: login user<br/>add new user
+login/signup-->>menu utama: logout Program<br/>Login Ke Menu Utama
+main--x add user:.
+Note left of add user: username<br/>password<br/>confirm
+
                     
-    ```seq
-    main-->Login: pilihan menu?
-    Note right of main: login user\n add new user
-    Login->menu utama: Logout Program\nLogin Ke Menu Utama
-    menu utama-->proses: *Search\n *Editing\n *History\n*logout
-    main-->add user:
-    Note left of add user: username\npassword\nconfirm
-    ```
 ## Sample Images
-Tampilan website inventory:
+Tampilan website inventory
 ![Login](./sample-img/sample-01.jpg)
 ![Tambah User](./sample-img/sample-02.jpg)
 ![Menu Utama](./sample-img/sample-03.jpg)
