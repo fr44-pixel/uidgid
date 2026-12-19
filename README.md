@@ -68,11 +68,10 @@ Lihat file LICENSE.
     ```
 ## Sample Images
 Tampilan website inventory:
-Markdown
-![Halaman Utama](./sample-img/sample-01.jpg)
-![](./sample-img/sample-02.jpg)
-![](./sample-img/sample-03.jpg)
-![](./sample-img/sample-04.jpg)
-![](./sample-img/sample-05.jpg)
-![](./sample-img/sample-06.jpg)
+![Login](./sample-img/sample-01.jpg)
+![Tambah User](./sample-img/sample-02.jpg)
+![Menu Utama](./sample-img/sample-03.jpg)
+![Pencarian](./sample-img/sample-04.jpg)
+![Perubahan](./sample-img/sample-05.jpg)
+![Sejarah](./sample-img/sample-06.jpg)
 
