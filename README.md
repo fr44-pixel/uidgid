@@ -68,10 +68,10 @@ Lihat file LICENSE.
     ```
 ## Sample Images
 Tampilan website inventory:
-![](./sample-img/sample-01.jpg)
-    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-02.jpg)
-    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-03.jpg)
-    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-04.jpg)
-    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-05.jpg)
-    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-06.jpg)
+![Halaman Utama](./sample-img/sample-01.jpg)
+![](./sample-img/sample-02.jpg)
+![](./sample-img/sample-03.jpg)
+![](./sample-img/sample-04.jpg)
+![](./sample-img/sample-05.jpg)
+![](./sample-img/sample-06.jpg)
 
