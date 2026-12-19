@@ -1,4 +1,4 @@
-                              UIDGID Website Inventory
+                         UIDGID Website Inventory
                     by Firmanto Ruslan <ruslan.62@yahoo.com>
                           https://ruslan01.my.id/
 
@@ -24,7 +24,7 @@ Website ini juga bisa di jalankan di semua jenis Distro Linux, Windows, MacOS
 
 1. Salin repo ini:
 
-   (git clone git@github.com:fr44-pixel/uidgid.git)
+       git clone git@github.com:fr44-pixel/uidgid.git
 
 2. Buat file koneksi database sendiri (file ini sengaja tidak ikut diupload):
    >`koneksi.php` di folder `/var/www/uidgid/`
