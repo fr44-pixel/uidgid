@@ -40,7 +40,7 @@ Website ini juga bisa di jalankan di semua jenis Distro Linux, Windows, MacOS
    >`$db = new mysqli($hostname, $username, $password, $dbname);`
    >`?>`
 
-4. Tabel `**.sql**` ada di dalam folder database
+4. Tabel **`.sql`** ada di dalam folder database
    sebelum di uplod buat Database SQL dengan nama `ruslan_uidgid`
 
 5. Arahkan nginx ke folder website di `/var/www/uidgid`
