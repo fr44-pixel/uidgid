@@ -26,33 +26,32 @@ Website ini juga bisa di jalankan di semua jenis Distro Linux, Windows, MacOS
 
        git clone git@github.com:fr44-pixel/uidgid.git
 
-2. Buat file koneksi database sendiri (file ini sengaja tidak ikut diupload):
+2. Buat file koneksi database sendiri (file ini sengaja tidak ikut diupload)
    >`koneksi.php` di folder `/var/www/uidgid/`
    >`dbcon.php` di dalam folder `monitorix/editing`,
    >`monitorix/searching`, dan `monitorix/sejarah`.
 
-3. Saat membuat file `koneksi.php` dan `dbcon.php` buat aturan penulisan seperti dibawah ini:   
+3. Saat membuat file `koneksi.php` dan `dbcon.php`, buat aturan penulisan seperti dibawah ini
    >`<?php`
    >`$hostname  = 'localhost';`
    >`$username  = 'root';`
    >`$password  = 'your-password';`
-   >`$dbname  = 'ruslan_cmwj';`
+   >`$dbname  = 'ruslan_uidgid';`
    >`$db = new mysqli($hostname, $username, $password, $dbname);`
    >`?>`
 
-4. Tabel **`.sql`** ada di dalam folder database
-   sebelum di uplod buat Database SQL dengan nama `ruslan_uidgid`
+4. Tabel `*.sql` ada di dalam folder database, sebelum di uplod buat Database SQL dengan nama `ruslan_uidgid`
 
 5. Arahkan nginx ke folder website di `/var/www/uidgid`
 
 ## Cara menggunakan
 
 1. Anda bisa login langsung dengan web-browser menggunakan
-   >`username:ruslan`
-   >`password:123321`
+   >`username: ruslan`
+   >`password: 123321`
 
 2. Anda bisa mendaftarkan user baru menggunakan
-   >`confirm:superadmin`
+   >`confirm: superadmin`
 
 ## Lisensi
 
