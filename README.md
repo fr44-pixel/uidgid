@@ -58,20 +58,20 @@ Lihat file LICENSE.
 
 ## Sequence Diagram
                     
-```seq
-main-->Login: pilihan menu?
-Note right of main: login user\n add new user
-Login->menu utama: Logout Program\nLogin Ke Menu Utama
-menu utama-->proses: *Search\n *Editing\n *History\n*logout
-main-->add user:
-Note left of add user: username\npassword\nconfirm
-```
+    ```seq
+    main-->Login: pilihan menu?
+    Note right of main: login user\n add new user
+    Login->menu utama: Logout Program\nLogin Ke Menu Utama
+    menu utama-->proses: *Search\n *Editing\n *History\n*logout
+    main-->add user:
+    Note left of add user: username\npassword\nconfirm
+    ```
 ## Sample Images
 Tampilan website inventory:
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-01.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-02.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-03.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-04.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-05.jpg)
-![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-06.jpg)
+    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-01.jpg)
+    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-02.jpg)
+    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-03.jpg)
+    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-04.jpg)
+    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-05.jpg)
+    ![](https://github.com/fr44-pixel/uidgid/tree/main/sample-img/sample-06.jpg)
 
